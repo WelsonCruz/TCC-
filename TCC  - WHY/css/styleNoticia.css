@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Martel&family=Ysabeau:ital@1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Exo&family=Poppins:wght@500&family=Roboto&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Exo&family=Kanit:ital,wght@1,500&family=Open+Sans:wght@700&family=Poppins:wght@500&family=Roboto&display=swap');
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    list-style: none;
+    font-family: 'Oswald', sans-serif;
+}
+/* Body do site*/
+body{
+    min-height: 100vh;
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+/*Menu do site*/
+header{
+    font-family: 'Oswald', sans-serif;
+position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    background: transparent;
+    padding: 28px 12%;
+    transition: all .50s ease;
+}
+/* Logo do site*/
+.why{
+  width: 70px; 
+  height: 35px;
+  margin-right: 20px;
+}
+.why img{
+  max-width: 100%; 
+ max-height: 100%;
+}
+/* Logo do site*/
+
+/* Elementos do navbar*/
+.elementos{
+    display:flex;
+    align-items: center;
+}
+
+.elementos span{
+    color:white;
+    font-size: 1.7rem;
+    font-weight: 600px;
+}
+/* Elementos do navbar*/
+
+/* Navbar do site*/
+.navbar{
+    display: flex;
+}
+.navbar a{
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 5px 0;
+    margin: 0px 30px;
+    transition: all .50s ease;
+}
+.navbar .ativado{
+    color: #d96afe;
+}
+.navbar a:hover{
+    color: #d966ff;
+}
+/*Login do site*/
+.main{
+    display: flex;
+    align-items: center;
+}
+.main a{
+    margin-right: 25px;
+    margin-left: 10px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all .50s ease;
+}
+.usuario{
+    display: flex;
+    align-items: center;
+}
+.usuario i{
+    color: #d966ff;
+    font-size: 25px;
+    margin-right: 7px;
+}
+.novousuario{
+  display: flex;
+  align-items: center;
+}
+.novousuario i{
+  color: #d966ff;
+  font-size: 25px;
+  margin-right: 7px;
+}
+.main a:hover{
+    color: #d966ff;
+}
+
+/*Parte dinamica */
+#menu-icon{
+    font-size: 35px;
+    color: white;
+    cursor: pointer;
+    z-index: 10001;
+    display: none;
+}
+
+@media(max-width: 1280px){
+    header{
+        padding: 14px 2%;
+        transition: .2s;
+    }
+    .navbar a{
+        padding: 5px 0;
+        margin: 0px 20px;
+    }
+}
+
+@media(max-width: 1090px){
+    #menu-icon{
+        display: block;
+
+    }
+    .navbar{
+        position: absolute;
+        top:100%;
+        right: -100%;
+        width: 200px;
+        height: 45vh;
+        background-color: #bf00ff;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        border-radius: 10px;
+        transition: all .50s ease;
+    }
+    .navbar a{
+        display:block;
+        margin: 12px 0;
+        padding: 0px 25px;
+        transition: all .50 ease;
+    }
+    .navbar a:hover{
+        color: floralwhite;
+        transform: translateY(5px);
+    }
+    .navbar a.active{
+        color: floralwhite;
+    }
+.navbar.open{
+    right: 2%;
+}
+}
+
+
+
+
+
+section.topo{
+    padding: 60px 4%;
+}
+.flex{
+    display: flex;
+}
+section.topo .flex{
+   align-items: center;
+   justify-content: center;
+   gap: 90px;
+}
+.topo h1{
+    font-size: 60px;
+    line-height: 70px;
+}
+.topo p{
+    font-size: 22px;
+}
+.topo .txt-topo p{
+    margin: 34px 0;
+}
+.topo .img-topo img{
+    position: relative;
+    animation: flutuar 1s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar{
+    0%{
+        top: -50px;
+    }
+    100%{
+        top: 20px;
+    }
+}
+.topo .img-topo img{
+    top: relative
+}
+
+
+
+
+
+
+.Inicio {
+    text-align: center; /* Centraliza o conteúdo dentro do contêiner */
+    margin-top: 50px; /* Adapte a margem superior conforme necessário */
+}
+
+h1 {
+    color: #bf00ff; /* Cor do texto do h1 */
+    font-size: 37px; /* Tamanho da fonte do h1 */
+    font-weight: bold; /* Peso da fonte do h1 */
+    text-align: justify; /* Centraliza o texto */
+    margin-left: 20px; /* Afastamento da margem esquerda */
+    margin-right: 20px; /* Afastamento da margem direita */
+    white-space: pre-line; /* Quebra de linha */
+
+}
+
+img.custom-image {
+    width: 910px; /* Largura específica para a imagem */
+    height: 606px; /* Altura específica para a imagem */
+    margin-top: 20px; /* Espaçamento superior para a imagem */
+  border-radius: 10px;
+}
+
+h4 {
+    color: #cecece; /* Cor do texto do h4 */
+    font-size: 20px;
+    text-align: justify; /* Tamanho da fonte do h4 */
+}
+h5{
+    color: #cecece;
+    font-size: 12px;
+}
+
+h2{
+    color: #bf00ff;
+    font-size: 40px;
+}
+p {color: #ffffff; /* Cor do texto do parágrafo */
+font-size: 18px; /* Tamanho da fonte do parágrafo */
+line-height: 1.5; /* Altura da linha para melhor legibilidade */
+margin-top: 20px; /* Espaçamento superior para o parágrafo */
+text-align: center; /* Centraliza o texto */
+white-space: pre-line; /* Mantém as quebras de linha do texto original */
+max-width: 800px; /* Define a largura máxima do parágrafo */
+margin-left: auto; /* Alinha o parágrafo à esquerda */
+margin-right: auto; /* Alinha o parágrafo à direita */
+}
+
+
+
+.titulo-centralizado {
+    text-align: center;
+    color: #000000;
+    margin: 20px 0;
+
+    border-top: 2px solid #333; /* Linha separadora acima do título */
+    padding-top: 10px; /* Espaçamento entre a linha e o título */
+
+}
+
+.container {
+    display: flex;
+    margin: 20px 0;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h6 {
+    color: #666;
+    font-size: 10px;
+}
+
+.descricao {
+    color: #666;
+    margin: 10px;
+    font-size: 1rem; /* Tamanho do texto */
+    line-height: 1.4; /* Espaçamento entre linhas */
+}
+
+
+
+
+
+
+
+
+
+
+
+.a-box {
+    display: inline-block;
+    width: 240px;
+    height: 200px;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .img-container {
+      height: 230px;
+      width: 200px;
+      overflow: hidden;
+      border-radius: 0px 0px 20px 20px;
+      display: inline-block;
+  }
+  
+  .img-container img {
+      transform: skew(0deg, -13deg);
+      height: 250px;
+      margin: -35px 0px 0px -70px;
+  }
+  
+  .inner-skew {
+      display: inline-block;
+      border-radius: 20px;
+      overflow: hidden;
+      padding: 0px;
+      transform: skew(0deg, 13deg);
+      font-size: 0px;
+      margin: 30px 0px 0px 0px;
+      background: #c8c2c2;
+      height: 250px;
+      width: 200px;
+  }
+  
+  .text-container {
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.2);
+    padding: 120px 20px 20px 20px;
+    border-radius: 20px;
+    background: #ffffff;
+    margin: -120px 0px 0px 0px;
+    line-height: 19px;
+    font-size: 14px;
+  }
+  
+  .text-container h3 {
+    margin: 20px 0px 10px 0px;
+    color: #000000;
+    font-size: 19px;
+  }
+
+.text-descricao{
+    color: black;
+    font-size: 15px;
+}
+  
+  .bloco-esquerda {
+    margin-right: auto;
+}
+
+.bloco-centro {
+    margin: 0 auto;
+}
+
+.bloco-direita {
+    margin-left: auto;
+}
+
+
+/* Seu código CSS anterior */
+
+.a-box {
+    transition: transform 0.5s ease-in-out;
+}
+
+.bloco-esquerda:hover {
+    transform: scale(1.1);
+}
+
+.bloco-centro:hover {
+    transform: scale(1.1);
+}
+
+.bloco-direita:hover {
+    transform: scale(1.1);
+}
+
+.fundo-preto {
+    background-color: #000; /* Cor preta de fundo */
+    color: #fff; /* Cor do texto branco para contrastar */
+    padding: 20px; /* Adapte conforme necessário */
+}
